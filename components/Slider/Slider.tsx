@@ -114,7 +114,6 @@ const Slider: React.FC<SliderProps> = ({
       <div className="flex items-center justify-between mb-14.5">
         <SectionsTit title={title} />
         <div className="flex items-center gap-[20px]">
-         
           <button
             onClick={isRTL ? handleNext : handlePrev}
             disabled={!(isRTL ? canGoNext : canGoPrev) || isTransitioning}
@@ -126,7 +125,6 @@ const Slider: React.FC<SliderProps> = ({
             )}
           >
             {isRTL ? (
-              
               <svg width="10" height="16" viewBox="0 0 10 16" fill="none">
                 <path
                   d="M1.5 1L8.5 8L1.5 15"
@@ -137,7 +135,6 @@ const Slider: React.FC<SliderProps> = ({
                 />
               </svg>
             ) : (
-              
               <svg width="10" height="16" viewBox="0 0 10 16" fill="none">
                 <path
                   d="M8.5 1L1.5 8L8.5 15"
@@ -150,7 +147,6 @@ const Slider: React.FC<SliderProps> = ({
             )}
           </button>
 
-          
           <button
             onClick={isRTL ? handlePrev : handleNext}
             disabled={!(isRTL ? canGoPrev : canGoNext) || isTransitioning}
@@ -162,7 +158,6 @@ const Slider: React.FC<SliderProps> = ({
             )}
           >
             {isRTL ? (
-             
               <svg width="10" height="16" viewBox="0 0 10 16" fill="none">
                 <path
                   d="M8.5 1L1.5 8L8.5 15"
@@ -173,7 +168,6 @@ const Slider: React.FC<SliderProps> = ({
                 />
               </svg>
             ) : (
-              
               <svg width="10" height="16" viewBox="0 0 10 16" fill="none">
                 <path
                   d="M1.5 1L8.5 8L1.5 15"
@@ -196,7 +190,9 @@ const Slider: React.FC<SliderProps> = ({
             getGapClass()
           )}
           style={{
-            transform: `translateX(-${getTransformValue()}%)`,
+            transform: isRTL
+              ? `translateX(${getTransformValue()}%)` 
+              : `translateX(-${getTransformValue()}%)`, 
           }}
         >
           {children.map((child, index) => (
