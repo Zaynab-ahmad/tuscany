@@ -1,0 +1,22 @@
+{
+  "loginTitle": "Login",
+  "signupTitle": "Create Account",
+  "nameLabel": "Name and Surname",
+  "namePlaceholder": "Enter your name and surname",
+  "emailLabel": "Email Address",
+  "emailPlaceholder": "Enter your email address",
+  "passwordLabel": "Password",
+  "passwordLoginPlaceholder": "Enter your password",
+  "passwordSignupPlaceholder": "Create a password",
+  "forgotPassword": "Forgot your password?",
+  "agreeText": "I agree with Terms and Privacy",
+  "loginButton": "Login",
+  "signupButton": "Sign Up",
+  "or": "or",
+  "loginGoogle": "Sign In with Google",
+  "signupGoogle": "Sign Up with Google",
+  "noAccount": "Don’t have an account?",
+  "haveAccount": "Already have an account?",
+  "signup": "Sign Up",
+  "login": "Log In"
+}

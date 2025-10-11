@@ -1,0 +1,21 @@
+{
+  "services": "Services",
+  "servicesList": [
+    "Bike and Rickshaw rental",
+    "Guided Tours of Lucca",
+    "Guided Bike Tour of Lucca",
+    "Trip In The Tuscan Hills",
+    "Transportation With Luxury Cars",
+    "Wine Tours By Bus With Guide"
+  ],
+  "home": "Home",
+  "homeList": ["Home", "About Us", "Tour Packages"],
+  "help": "Help",
+  "helpList": ["Terms of Use", "Privacy Policy"],
+  "contacts": "Contacts",
+  "address": "Piazza Napoleone, Lucca, Tuscany",
+  "phone": "+39 346 368 5708",
+  "email": "italiainlimo@gmail.com",
+  "socialMedia": "Social Media",
+  "copyright": "© 2025. All rights reserved."
+}

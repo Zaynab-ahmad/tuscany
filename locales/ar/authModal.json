@@ -1,0 +1,22 @@
+{
+  "loginTitle": "تسجيل الدخول",
+  "signupTitle": "إنشاء حساب",
+  "nameLabel": "الاسم الكامل",
+  "namePlaceholder": "أدخل اسمك ولقبك",
+  "emailLabel": "البريد الإلكتروني",
+  "emailPlaceholder": "أدخل بريدك الإلكتروني",
+  "passwordLabel": "كلمة المرور",
+  "passwordLoginPlaceholder": "أدخل كلمة المرور",
+  "passwordSignupPlaceholder": "قم بإنشاء كلمة مرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "agreeText": "أوافق على الشروط وسياسة الخصوصية",
+  "loginButton": "تسجيل الدخول",
+  "signupButton": "إنشاء الحساب",
+  "or": "أو",
+  "loginGoogle": "تسجيل الدخول عبر جوجل",
+  "signupGoogle": "إنشاء الحساب عبر جوجل",
+  "noAccount": "ليس لديك حساب؟",
+  "haveAccount": "لديك حساب بالفعل؟",
+  "signup": "إنشاء حساب",
+  "login": "تسجيل الدخول"
+}

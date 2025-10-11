@@ -1,0 +1,45 @@
+{
+  "exploreCard": [
+    {
+      "image": "/images/explore1.webp",
+      "title": "Lucca Bike Tour",
+      "date": "Every day",
+      "price": "34",
+      "people": "3-10 people",
+      "description": "A tour of the city and its surroundings led by a professional guide. Relax and enjoy the tropical paradise with world-class service."
+    },
+    {
+      "image": "/images/explore2.webp",
+      "title": "Wine Tasting in Tuscany",
+      "date": "Monday",
+      "price": "34",
+      "people": "10-30 people",
+      "description": "Here lies the true magic where you can taste the best Tuscan wine with delicious food. Relax and enjoy the premium service."
+    },
+    {
+      "image": "/images/explore3.webp",
+      "title": "Cinque Terre Tour",
+      "date": "To be decided",
+      "price": "34",
+      "people": "10-50 people",
+      "description": "Visiting the Five Lands is a must, and you will never get enough of going there. Relax and enjoy the excellent service."
+    },
+    {
+      "image": "/images/explore4.webp",
+      "title": "Siena and Surroundings",
+      "date": "To be decided",
+      "price": "34",
+      "people": "5-10 people",
+      "description": "Visit the beautiful city of Siena and the towns around it to live an unforgettable experience with premium service."
+    },
+    {
+      "image": "/images/explore1.webp",
+      "title": "Rome",
+      "date": "Sunday",
+      "price": "45",
+      "people": "3-10 people",
+      "description": "Visit Rome and enjoy its beauty and famous landmarks. Relax and enjoy the tropical paradise with exceptional service."
+    }
+  ],
+  "from": "from"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "استمتع بأفضل طريقة!",
+  "paragraph": "استمتع بخدماتنا لرحلتك في أي وقت",
+  "text": "اطلع على عروض رحلاتنا",
+  "Puplic Tour": "رحلات عامة",
+  "Private Tour": "رحلات خاصة",
+  "Number of people": "عدد الأشخاص",
+  "Date": "التاريخ",
+  "Time": "الوقت",
+  "Tour": "الرحلات",
+  "Transportation": "النقل",
+
+  "Choose number": "اختر العدد",
+  "Choose Date": "اختر التاريخ",
+  "Choose time": "اختر الوقت",
+  "Select tour": "اختر الرحلة",
+  "Select transportation": "اختر وسيلة النقل",
+
+  "1": "1",
+  "2": "2",
+  "3+": "3+",
+
+  "Morning": "صباحًا",
+  "Afternoon": "بعد الظهر",
+  "Evening": "مساءً",
+
+  "City Tour": "جولة في المدينة",
+  "Museum Tour": "جولة في المتحف",
+  "Night Tour": "جولة ليلية",
+
+  "Bus": "حافلة",
+  "Taxi": "تاكسي",
+  "Walk": "سيرًا على الأقدام"
+}

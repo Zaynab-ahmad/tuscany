@@ -1,0 +1,24 @@
+{
+   "testimonialCard": [
+  {
+    "name": "Lyod Gomez",
+    "avatar": "/images/customer.png",
+    "message": "But I must explain to you how this mistaken idea of denouncing pleasure and praising pain was born. I will give you a complete account of the system, and explain the actual teachings of the great explorer of the truth, the master-builder of human happiness. No one rejects, dislikes, or avoids pleasure itself, because it is pleasure."
+  },
+  {
+    "name": "Sophia Martinez",
+    "avatar": "/images/customer.png",
+    "message": "This service is absolutely fantastic. From start to finish, the team provided excellent support and ensured everything went smoothly. Highly recommended!"
+  },
+  {
+    "name": "Ali Khan",
+    "avatar": "/images/customer.png",
+    "message": "I had an amazing experience. The professionalism and friendliness made my trip unforgettable. Will definitely come back again."
+  },
+  {
+    "name": "Emma Brown",
+    "avatar": "/images/customer.png",
+    "message": "The attention to detail and customer care is unmatched. I felt welcomed and valued throughout the entire process."
+  }
+]
+}

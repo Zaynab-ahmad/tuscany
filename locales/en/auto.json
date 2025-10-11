@@ -1,0 +1,24 @@
+{
+  "auto": [
+    {
+      "src": "/images/Auto1.png",
+      "title": "Bike and rickshaw rental",
+      "text": "Book your quality vehicle quickly for an hour or all day!"
+    },
+    {
+      "src": "/images/Auto2.png",
+      "title": "Guided tour of the countryside",
+      "text": "Live the real Lucchese experience by visiting the suburbs by bike!"
+    },
+    {
+      "src": "/images/Auto3.png",
+      "title": "Taxi and NCC service",
+      "text": "Do you need not only a bike but also a driver? Then you have found the right place!"
+    },
+    {
+      "src": "/images/Auto4.png",
+      "title": "Bus Package",
+      "text": "Perfect for groups! Enjoy comfort and flexibility with our full bus service."
+    }
+  ]
+}

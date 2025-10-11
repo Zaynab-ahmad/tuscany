@@ -1,0 +1,23 @@
+{
+  "name": "Name and Surname",
+  "phone": "Telephone Number",
+  "email": "Email Address",
+  "service": "Service Type",
+  "date": "Date",
+  "time": "Time",
+  "serviceOptions": {
+    "guidedTour": "Guided Tour",
+    "hourlyRental": "Hourly Rental",
+    "fullDayRental": "Full‑Day Rental",
+    "airportTransfer": "Airport Transfer"
+  },
+  "placeholders": {
+    "name": "Enter your name and surname",
+    "phone": "Enter your telephone number",
+    "email": "Enter your email address",
+    "service": "Select the service type",
+    "date": "Select date",
+    "time": "Select time"
+  },
+  "submit": "Book Now"
+}

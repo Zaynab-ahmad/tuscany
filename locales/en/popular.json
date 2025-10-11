@@ -1,0 +1,54 @@
+{
+  "title": "The Most Popular Packages",
+  "day": "day",
+  "packages": [
+    {
+      "src": "/images/popular1.png",
+      "title": "BIKE / RICKSHAW",
+      "price": 10,
+      "features": [
+        { "iconSrc": "/icons/oneday.svg", "txt": "Your bike for a day" },
+        { "iconSrc": "/icons/map.svg", "txt": "City App" },
+        { "iconSrc": "/icons/citymap.svg", "txt": "Discount on Rickshaw" },
+        { "iconSrc": "/icons/support.svg", "txt": "Guaranteed Support" }
+      ],
+      "button": "Book Now"
+    },
+    {
+      "src": "/images/popular2.png",
+      "title": "BIKE TOURS",
+      "price": 30,
+      "features": [
+        { "iconSrc": "/icons/mountain.svg", "txt": "A Mountain Bike Included" },
+        { "iconSrc": "/icons/guide.svg", "txt": "A Guide For You" },
+        { "iconSrc": "/icons/water.svg", "txt": "Bottle of water" },
+        { "iconSrc": "/icons/support.svg", "txt": "Guaranteed Support" }
+      ],
+      "button": "Book Now"
+    },
+    {
+      "src": "/images/popular3.png",
+      "title": "BUS TRIPS",
+      "price": 45,
+      "features": [
+        { "iconSrc": "/icons/ticket.svg", "txt": "Park ticket" },
+        { "iconSrc": "/icons/bus.svg", "txt": "Return bus" },
+        { "iconSrc": "/icons/companion.svg", "txt": "Companion" },
+        { "iconSrc": "/icons/support.svg", "txt": "Guaranteed Support" }
+      ],
+      "button": "Book Now"
+    },
+    {
+      "src": "/images/popular4.png",
+      "title": "TRANSFER",
+      "price": 10,
+      "features": [
+        { "iconSrc": "/icons/driver.svg", "txt": "Personal Driver" },
+        { "iconSrc": "/icons/icon_location.svg", "txt": "Wherever You Want" },
+        { "iconSrc": "/icons/bestprice.svg", "txt": "At the best price" },
+        { "iconSrc": "/icons/support.svg", "txt": "Guaranteed Support" }
+      ],
+      "button": "Book Now"
+    }
+  ]
+}

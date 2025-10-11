@@ -1,0 +1,54 @@
+{
+  "title": "أكثر الباقات شعبية",
+  "day": "باليوم",
+  "packages": [
+    {
+      "src": "/images/popular1.png",
+      "title": "دراجة / عربة",
+      "price": 10,
+      "features": [
+        { "iconSrc": "/icons/oneday.svg", "txt": "دراجتك ليوم كامل" },
+        { "iconSrc": "/icons/map.svg", "txt": "تطبيق المدينة" },
+        { "iconSrc": "/icons/citymap.svg", "txt": "خصم على العربة" },
+        { "iconSrc": "/icons/support.svg", "txt": "دعم مضمون" }
+      ],
+       "button": "احجز الآن"
+    },
+    {
+      "src": "/images/popular2.png",
+      "title": "جولات بالدراجة",
+      "price": 30,
+      "features": [
+        { "iconSrc": "/icons/mountain.svg", "txt": "دراجة جبلية متضمنة" },
+        { "iconSrc": "/icons/guide.svg", "txt": "مرشد سياحي" },
+        { "iconSrc": "/icons/water.svg", "txt": "زجاجة ماء" },
+        { "iconSrc": "/icons/support.svg", "txt": "دعم مضمون" }
+      ],
+       "button": "احجز الآن"
+    },
+    {
+      "src": "/images/popular3.png",
+      "title": "رحلات بالحافلة",
+      "price": 45,
+      "features": [
+        { "iconSrc": "/icons/ticket.svg", "txt": "تذكرة المتنزه" },
+        { "iconSrc": "/icons/bus.svg", "txt": "حافلة ذهاب وإياب" },
+        { "iconSrc": "/icons/companion.svg", "txt": "رفيق" },
+        { "iconSrc": "/icons/support.svg", "txt": "دعم مضمون" }
+      ],
+        "button": "احجز الآن"
+    },
+    {
+      "src": "/images/popular4.png",
+      "title": "خدمة النقل",
+      "price": 10,
+      "features": [
+        { "iconSrc": "/icons/driver.svg", "txt": "سائق خاص" },
+        { "iconSrc": "/icons/icon_location.svg", "txt": "إلى أي مكان تريد" },
+        { "iconSrc": "/icons/bestprice.svg", "txt": "بالأفضل سعر" },
+        { "iconSrc": "/icons/support.svg", "txt": "دعم مضمون" }
+      ],
+      "button": "احجز الآن"
+    }
+  ]
+}
