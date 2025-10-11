@@ -11,6 +11,7 @@
   "dependencies": {
     "i18next": "^25.5.2",
     "i18next-resources-to-backend": "^1.2.1",
+    "lightningcss": "^1.30.2",
     "next": "^15.4.1",
     "next-i18n-router": "^5.4.0",
     "next-intl": "^4.3.9",
