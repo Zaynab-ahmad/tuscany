@@ -35,21 +35,18 @@ export const metadata: Metadata = {
 export function generateStaticParams() {
   return i18nConfig.locales.map((locale: string) => ({ locale }));
 }
-
 export default async function RootLayout({
   children,
-  params: { locale },
-}: Props) {
-  // Define the namespaces you need globally
-  const namespaces = [
-    "navigation",
-    "footer",
-    "authModal",
-  ];
+  params,
+}: {
+  children: React.ReactNode;
+  params: { locale: string };
+}) {
+  const { locale } = await params; 
 
+  const namespaces = ["navigation", "footer", "authModal"];
   const resources: Record<string, any> = { [locale]: {} };
 
-  // Dynamically import all JSON files for the locale
   await Promise.all(
     namespaces.map(async (ns) => {
       try {

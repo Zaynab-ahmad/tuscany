@@ -13,9 +13,10 @@ const i18nNamespaces = [
   "slider",
   "testimonialCard",
 ];
+export default async function About(props: { params: Promise<{ locale: string }> }) {
+  const { locale } = await props.params; 
 
-
-async function About({ params: { locale } }: { params: { locale: string } }) {
+// async function About({ params: { locale } }: { params: { locale: string } }) {
   const { t, resources } = await initializeTranslations(locale, i18nNamespaces);
    const testimonialCardsData = t("testimonialCard:testimonialCard", {
      returnObjects: true,
@@ -60,4 +61,3 @@ async function About({ params: { locale } }: { params: { locale: string } }) {
     </TranslationsProvider>
   );
 };
-export default About;

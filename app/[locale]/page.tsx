@@ -25,8 +25,10 @@ const i18nNamespaces = [
   "footer",
   "authModal"
 ];
+export default async function Home(props: { params: Promise<{ locale: string }> }) {
+  const { locale } = await props.params; 
 
-async function Home({ params: { locale } }: { params: { locale: string } }) {
+// async function Home({ params: { locale } }: { params: { locale: string } }) {
  const { t, resources } = await initializeTranslations(locale, i18nNamespaces);
 
  const exploreCardsData = t("exploreCard:exploreCard", {
@@ -96,5 +98,4 @@ async function Home({ params: { locale } }: { params: { locale: string } }) {
   );
 }
 
-export default Home;
 
